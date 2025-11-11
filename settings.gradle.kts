@@ -11,6 +11,7 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
+
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
@@ -20,4 +21,15 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "PhoneAcc"
-include(":app")
+include(
+    ":app",
+    ":core:design",
+    ":core:voice",
+    ":core:nlu",
+    ":domain:actions",
+    ":service:accessibility",
+    ":service:overlay",
+    ":feature:home",
+    ":feature:scenes",
+    ":data:settings"
+)
